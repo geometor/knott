@@ -54,7 +54,7 @@ Reference & Project
       .. rubric:: Scholarly Apparatus
 
       * :doc:`People <people/index>` — Profiles of Ron Knott and historical contributors to Fibonacci and golden-ratio theory
-      * :doc:`Bibliography <bibliography>` & :doc:`Notation <notation/index>` — Source references and algebraic conventions
+      * :doc:`Bibliography </bibliography/index>` & :doc:`Notation <notation/index>` — Source references and algebraic conventions
       * :doc:`Glossary <glossary>` — Definitions of phigits, Zeckendorf bases, Penrose tiles, and Sturmian sequences
 
    .. container:: home-col
@@ -71,7 +71,7 @@ Reference & Project
 
    catalog/index
    people/index
-   bibliography
+   bibliography/index
    about/index
    notation/index
    usage/index
