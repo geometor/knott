@@ -2258,6 +2258,9 @@
           "English"
         ]
       },
+      "bib": {
+        "citation_key": "knott_fibonacci_web"
+      },
       "labels": [
         "source-knott-fibonacci-web"
       ]
