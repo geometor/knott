@@ -17,25 +17,9 @@ Ron Knott
 Inside This Reference
 ---------------------
 
-.. container:: home-book-hero
-
-   .. container:: home-book-thumb plate-light
-
-      .. image:: catalog/01-flat-geometry/02-golden-rectangles-and-spiral/knott-1-2.g1.svg
-         :alt: Golden rectangle, root-5 rectangle, and whirling-square gnomonic spiral diagram
-         :target: catalog/index.html
-
-   .. container:: home-book-body
-
-      .. rubric:: University of Surrey Archive · 6 Collections · 22 Certified Models
-
-      **Mathematical Catalog of Fibonacci Numbers and the Golden Section** — Six thematic collections spanning planar golden constructions, exact pentagonal and :math:`3^\circ` trigonometry, orthogonal polyhedra, Bergman base-:math:`\Phi` phigits, Wythoff–Beatty arrays, and Fibonacci–Lucas identities.
-
-      .. container:: home-actions
-
-         * :doc:`Open Mathematical Catalog → <catalog/index>`
-         * :doc:`Flat Geometry → <catalog/01-flat-geometry/index>`
-         * :doc:`Phigits & Algebra → <catalog/04-phigits-and-algebra/index>`
+.. card:: catalog/index
+   :layout: hero
+   :highlights: Flat Geometry <catalog/01-flat-geometry/index>, Phigits & Algebra <catalog/04-phigits-and-algebra/index>
 
 Key Features
 ------------
