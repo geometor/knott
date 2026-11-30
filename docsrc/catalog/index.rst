@@ -10,6 +10,9 @@
 :year: 1996
 :year_label: 1996–2025
 :excerpt: A 22-entry exact symbolic mathematical catalog of the planar and solid Golden Ratio constructions, exact trigonometry, phigit numeral systems, and Fibonacci–Lucas structures curated by Dr. Ron Knott.
+:kicker: University of Surrey Archive · 6 Collections · 22 Certified Models
+:description: Six thematic collections spanning planar golden constructions, exact pentagonal and 3^\circ trigonometry, orthogonal polyhedra, Bergman base-\Phi phigits, Wythoff.
+:card_image: catalog/01-flat-geometry/02-golden-rectangles-and-spiral/knott-1-2.g1.svg
 
 .. _knott-catalog:
 
