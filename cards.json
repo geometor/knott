@@ -27,54 +27,882 @@
         "about-index"
       ]
     },
-    "bibliography": {
-      "id": "bibliography",
-      "docname": "bibliography",
+    "bibliography/bergman1957": {
+      "id": "bibliography/bergman1957",
+      "docname": "bibliography/bergman1957",
+      "type": "reference",
+      "title": "A Number System with an Irrational Base",
+      "url": "https://geometor.github.io/knott/bibliography/bergman1957.html",
+      "kicker": "GEOMETOR • knott",
+      "description": "George M. Bergman, A Number System with an Irrational Base (Mathematics Magazine 31(2), Nov.–Dec. 1957, 98–110).",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/knott/_static/medallion.svg",
+      "image_alt": "A Number System with an Irrational Base",
+      "facets": {
+        "author": "George M. Bergman",
+        "year": "1957",
+        "year_sort": 1957,
+        "year_display": "1957"
+      },
+      "bib": {
+        "citation_key": "bergman1957"
+      },
+      "labels": [
+        "cite-bergman1957"
+      ]
+    },
+    "bibliography/coxeter1973": {
+      "id": "bibliography/coxeter1973",
+      "docname": "bibliography/coxeter1973",
+      "type": "reference",
+      "title": "Regular Polytopes (3rd ed.) & Introduction to Geometry",
+      "url": "https://geometor.github.io/knott/bibliography/coxeter1973.html",
+      "kicker": "GEOMETOR • knott",
+      "description": "H. S. M. Coxeter, Regular Polytopes (3rd ed.) & Introduction to Geometry (Dover, 1973; Wiley, 1969 (Ch. 11: The Golden Section and Phyllotaxis)).",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/knott/_static/medallion.svg",
+      "image_alt": "Regular Polytopes (3rd ed.) & Introduction to Geometry",
+      "facets": {
+        "author": "H. S. M. Coxeter",
+        "year": "1969",
+        "year_sort": 1969,
+        "year_display": "1969",
+        "edition_year": "1973"
+      },
+      "bib": {
+        "citation_key": "coxeter1973"
+      },
+      "labels": [
+        "cite-coxeter1973"
+      ]
+    },
+    "bibliography/euclidelements": {
+      "id": "bibliography/euclidelements",
+      "docname": "bibliography/euclidelements",
+      "type": "reference",
+      "title": "The Thirteen Books of Euclid’s Elements",
+      "url": "https://geometor.github.io/knott/bibliography/euclidelements.html",
+      "kicker": "GEOMETOR • knott",
+      "description": "Euclid (trans. Sir Thomas L. Heath), The Thirteen Books of Euclid’s Elements (Books II.11, IV.10–11, IV.16, VI.def.3, VI.30, XIII.1–18 (Cambridge, 1908)).",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/knott/_static/medallion.svg",
+      "image_alt": "The Thirteen Books of Euclid’s Elements",
+      "facets": {
+        "author": "Euclid (trans. Sir Thomas L. Heath)",
+        "year": "-300",
+        "year_sort": -300,
+        "year_label": "ca. 300 BCE",
+        "year_display": "ca. 300 BCE",
+        "edition_year": "1908"
+      },
+      "bib": {
+        "citation_key": "euclidelements"
+      },
+      "labels": [
+        "cite-euclidelements"
+      ]
+    },
+    "bibliography/gardner1956": {
+      "id": "bibliography/gardner1956",
+      "docname": "bibliography/gardner1956",
+      "type": "reference",
+      "title": "Mathematics, Magic and Mystery",
+      "url": "https://geometor.github.io/knott/bibliography/gardner1956.html",
+      "kicker": "GEOMETOR • knott",
+      "description": "Martin Gardner, Mathematics, Magic and Mystery (Dover Publications, New York, 1956 (Ch. 7: Geometrical Vanishes)).",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/knott/_static/medallion.svg",
+      "image_alt": "Mathematics, Magic and Mystery",
+      "facets": {
+        "author": "Martin Gardner",
+        "year": "1956",
+        "year_sort": 1956,
+        "year_display": "1956"
+      },
+      "bib": {
+        "citation_key": "gardner1956"
+      },
+      "labels": [
+        "cite-gardner1956"
+      ]
+    },
+    "bibliography/gardner1977": {
+      "id": "bibliography/gardner1977",
+      "docname": "bibliography/gardner1977",
+      "type": "reference",
+      "title": "Extraordinary Nonperiodic Tilings That Enrich the Theory of Tiles",
+      "url": "https://geometor.github.io/knott/bibliography/gardner1977.html",
+      "kicker": "GEOMETOR • knott",
+      "description": "Martin Gardner, Extraordinary Nonperiodic Tilings That Enrich the Theory of Tiles (Scientific American 236(1), January 1977, 110–121).",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/knott/_static/medallion.svg",
+      "image_alt": "Extraordinary Nonperiodic Tilings That Enrich the Theory of Tiles",
+      "facets": {
+        "author": "Martin Gardner",
+        "year": "1977",
+        "year_sort": 1977,
+        "year_display": "1977"
+      },
+      "bib": {
+        "citation_key": "gardner1977"
+      },
+      "labels": [
+        "cite-gardner1977"
+      ]
+    },
+    "bibliography/gauss1801": {
+      "id": "bibliography/gauss1801",
+      "docname": "bibliography/gauss1801",
+      "type": "reference",
+      "title": "Disquisitiones Arithmeticae",
+      "url": "https://geometor.github.io/knott/bibliography/gauss1801.html",
+      "kicker": "GEOMETOR • knott",
+      "description": "Carl Friedrich Gauss, Disquisitiones Arithmeticae (Section VII, arts. 365–366 (Leipzig, 1801)).",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/knott/_static/medallion.svg",
+      "image_alt": "Disquisitiones Arithmeticae",
+      "facets": {
+        "author": "Carl Friedrich Gauss",
+        "year": "1801",
+        "year_sort": 1801,
+        "year_display": "1801"
+      },
+      "bib": {
+        "citation_key": "gauss1801"
+      },
+      "labels": [
+        "cite-gauss1801"
+      ]
+    },
+    "bibliography/hambidge1920": {
+      "id": "bibliography/hambidge1920",
+      "docname": "bibliography/hambidge1920",
+      "type": "reference",
+      "title": "Dynamic Symmetry: The Greek Vase",
+      "url": "https://geometor.github.io/knott/bibliography/hambidge1920.html",
+      "kicker": "GEOMETOR • knott",
+      "description": "Jay Hambidge, Dynamic Symmetry: The Greek Vase (Yale University Press, 1920).",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/knott/_static/medallion.svg",
+      "image_alt": "Dynamic Symmetry: The Greek Vase",
+      "facets": {
+        "author": "Jay Hambidge",
+        "year": "1920",
+        "year_sort": 1920,
+        "year_display": "1920"
+      },
+      "bib": {
+        "citation_key": "hambidge1920"
+      },
+      "labels": [
+        "cite-hambidge1920"
+      ]
+    },
+    "bibliography/honsberger1985": {
+      "id": "bibliography/honsberger1985",
+      "docname": "bibliography/honsberger1985",
+      "type": "reference",
+      "title": "Mathematical Gems III",
+      "url": "https://geometor.github.io/knott/bibliography/honsberger1985.html",
+      "kicker": "GEOMETOR • knott",
+      "description": "Ross Honsberger, Mathematical Gems III (Mathematical Association of America, 1985 (Ch. 8: A Second Look at the Fibonacci and Lucas Numbers)).",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/knott/_static/medallion.svg",
+      "image_alt": "Mathematical Gems III",
+      "facets": {
+        "author": "Ross Honsberger",
+        "year": "1985",
+        "year_sort": 1985,
+        "year_display": "1985"
+      },
+      "bib": {
+        "citation_key": "honsberger1985"
+      },
+      "labels": [
+        "cite-honsberger1985"
+      ]
+    },
+    "bibliography/horadam1961": {
+      "id": "bibliography/horadam1961",
+      "docname": "bibliography/horadam1961",
+      "type": "reference",
+      "title": "Fibonacci Number Triples",
+      "url": "https://geometor.github.io/knott/bibliography/horadam1961.html",
+      "kicker": "GEOMETOR • knott",
+      "description": "Alwyn F. Horadam, Fibonacci Number Triples (American Mathematical Monthly 68(8), 1961, 751–753).",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/knott/_static/medallion.svg",
+      "image_alt": "Fibonacci Number Triples",
+      "facets": {
+        "author": "Alwyn F. Horadam",
+        "year": "1220",
+        "year_sort": 1220,
+        "year_display": "1220",
+        "edition_year": "1961"
+      },
+      "bib": {
+        "citation_key": "horadam1961"
+      },
+      "labels": [
+        "cite-horadam1961"
+      ]
+    },
+    "bibliography/horadam1962": {
+      "id": "bibliography/horadam1962",
+      "docname": "bibliography/horadam1962",
+      "type": "reference",
+      "title": "Fibonacci Sequences and a Geometrical Paradox",
+      "url": "https://geometor.github.io/knott/bibliography/horadam1962.html",
+      "kicker": "GEOMETOR • knott",
+      "description": "Alwyn F. Horadam, Fibonacci Sequences and a Geometrical Paradox (Mathematics Magazine 35(1), 1962, 1–11).",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/knott/_static/medallion.svg",
+      "image_alt": "Fibonacci Sequences and a Geometrical Paradox",
+      "facets": {
+        "author": "Alwyn F. Horadam",
+        "year": "1220",
+        "year_sort": 1220,
+        "year_display": "1220",
+        "edition_year": "1962"
+      },
+      "bib": {
+        "citation_key": "horadam1962"
+      },
+      "labels": [
+        "cite-horadam1962"
+      ]
+    },
+    "bibliography/hurwitz1891": {
+      "id": "bibliography/hurwitz1891",
+      "docname": "bibliography/hurwitz1891",
+      "type": "reference",
+      "title": "Ueber die angenäherte Darstellung der Irrationalzahlen durch rationale Brüche",
+      "url": "https://geometor.github.io/knott/bibliography/hurwitz1891.html",
+      "kicker": "GEOMETOR • knott",
+      "description": "Adolf Hurwitz, Ueber die angenäherte Darstellung der Irrationalzahlen durch rationale Brüche (Mathematische Annalen 39 (1891), 279–284).",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/knott/_static/medallion.svg",
+      "image_alt": "Ueber die angenäherte Darstellung der Irrationalzahlen durch rationale Brüche",
+      "facets": {
+        "author": "Adolf Hurwitz",
+        "year": "1891",
+        "year_sort": 1891,
+        "year_display": "1891"
+      },
+      "bib": {
+        "citation_key": "hurwitz1891"
+      },
+      "labels": [
+        "cite-hurwitz1891"
+      ]
+    },
+    "bibliography/index": {
+      "id": "bibliography/index",
+      "docname": "bibliography/index",
       "type": "article",
       "title": "Bibliography",
-      "url": "https://geometor.github.io/knott/bibliography.html",
+      "url": "https://geometor.github.io/knott/bibliography/",
       "kicker": "GEOMETOR • knott",
-      "description": "Primary online reference pages by Dr. Ron Knott (© 1996–2025 Dr. Ron Knott, University of Surrey) and classical/modern mathematical treatises cited across this catalog.",
-      "description_source": "fallback",
+      "description": "Searchable record-based bibliography of primary treatises, monographs, and references cited across this archive.",
+      "description_source": "meta",
       "emblem": "https://geometor.github.io/knott/_static/medallion.svg",
       "image_alt": "Bibliography",
       "labels": [
-        "bibliography",
-        "cite-knottfibhub",
-        "cite-knottphi2d",
-        "cite-knottsimpletrig",
-        "cite-knottphi3d",
-        "cite-knottpropsphi",
-        "cite-knottphigits",
-        "cite-knottgoldenstring",
-        "cite-knottfibrep",
-        "cite-knottfibgen",
-        "cite-knottpythag",
-        "cite-knottpuzzles2",
-        "cite-knottformulae",
-        "cite-knottfibpi",
-        "cite-knottnature",
-        "cite-euclidelements",
-        "cite-pacioli1509",
-        "cite-hambidge1920",
-        "cite-wildberger2005",
-        "cite-penrose1974",
-        "cite-gardner1977",
-        "cite-gauss1801",
-        "cite-coxeter1973",
-        "cite-vajda1989",
-        "cite-hurwitz1891",
-        "cite-bergman1957",
-        "cite-zeckendorf1972",
-        "cite-wythoff1907",
-        "cite-stolarsky1977",
-        "cite-morrison1980",
-        "cite-horadam1961",
-        "cite-gardner1956",
-        "cite-horadam1962",
-        "cite-honsberger1985",
-        "cite-lehmer1936",
+        "bibliography"
+      ]
+    },
+    "bibliography/knottfibgen": {
+      "id": "bibliography/knottfibgen",
+      "docname": "bibliography/knottfibgen",
+      "type": "reference",
+      "title": "General Fibonacci Series, Wythoff and Stolarsky Arrays",
+      "url": "https://geometor.github.io/knott/bibliography/knottfibgen.html",
+      "kicker": "GEOMETOR • knott",
+      "description": "Dr. Ron Knott, General Fibonacci Series, Wythoff and Stolarsky Arrays (University of Surrey, 1996–2025 (fibGen.html)) — https://r-knott.surrey.ac.uk/Fibonacci/fibGen.html.",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/knott/_static/medallion.svg",
+      "image_alt": "General Fibonacci Series, Wythoff and Stolarsky Arrays",
+      "facets": {
+        "author": "Dr. Ron Knott",
+        "year": "1220",
+        "year_sort": 1220,
+        "year_display": "1220",
+        "edition_year": "2025"
+      },
+      "bib": {
+        "citation_key": "knottfibgen"
+      },
+      "labels": [
+        "cite-knottfibgen"
+      ]
+    },
+    "bibliography/knottfibhub": {
+      "id": "bibliography/knottfibhub",
+      "docname": "bibliography/knottfibhub",
+      "type": "reference",
+      "title": "Fibonacci Numbers, the Golden Section and the Golden String",
+      "url": "https://geometor.github.io/knott/bibliography/knottfibhub.html",
+      "kicker": "GEOMETOR • knott",
+      "description": "Dr. Ron Knott, Fibonacci Numbers, the Golden Section and the Golden String (University of Surrey, 1996–2025 (fib.html)) — https://r-knott.surrey.ac.uk/Fibonacci/fib.html.",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/knott/_static/medallion.svg",
+      "image_alt": "Fibonacci Numbers, the Golden Section and the Golden String",
+      "facets": {
+        "author": "Dr. Ron Knott",
+        "year": "1220",
+        "year_sort": 1220,
+        "year_display": "1220",
+        "edition_year": "2025"
+      },
+      "bib": {
+        "citation_key": "knottfibhub"
+      },
+      "labels": [
+        "cite-knottfibhub"
+      ]
+    },
+    "bibliography/knottfibpi": {
+      "id": "bibliography/knottfibpi",
+      "docname": "bibliography/knottfibpi",
+      "type": "reference",
+      "title": "The Fibonacci Numbers in a Formula for Pi",
+      "url": "https://geometor.github.io/knott/bibliography/knottfibpi.html",
+      "kicker": "GEOMETOR • knott",
+      "description": "Dr. Ron Knott, The Fibonacci Numbers in a Formula for Pi (University of Surrey, 1996–2025 (fibpi.html)) — https://r-knott.surrey.ac.uk/Fibonacci/fibpi.html.",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/knott/_static/medallion.svg",
+      "image_alt": "The Fibonacci Numbers in a Formula for Pi",
+      "facets": {
+        "author": "Dr. Ron Knott",
+        "year": "1220",
+        "year_sort": 1220,
+        "year_display": "1220",
+        "edition_year": "2025"
+      },
+      "bib": {
+        "citation_key": "knottfibpi"
+      },
+      "labels": [
+        "cite-knottfibpi"
+      ]
+    },
+    "bibliography/knottfibrep": {
+      "id": "bibliography/knottfibrep",
+      "docname": "bibliography/knottfibrep",
+      "type": "reference",
+      "title": "Fibonacci Representations of Numbers",
+      "url": "https://geometor.github.io/knott/bibliography/knottfibrep.html",
+      "kicker": "GEOMETOR • knott",
+      "description": "Dr. Ron Knott, Fibonacci Representations of Numbers (University of Surrey, 1996–2025 (fibrep.html)) — https://r-knott.surrey.ac.uk/Fibonacci/fibrep.html.",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/knott/_static/medallion.svg",
+      "image_alt": "Fibonacci Representations of Numbers",
+      "facets": {
+        "author": "Dr. Ron Knott",
+        "year": "1220",
+        "year_sort": 1220,
+        "year_display": "1220",
+        "edition_year": "2025"
+      },
+      "bib": {
+        "citation_key": "knottfibrep"
+      },
+      "labels": [
+        "cite-knottfibrep"
+      ]
+    },
+    "bibliography/knottformulae": {
+      "id": "bibliography/knottformulae",
+      "docname": "bibliography/knottformulae",
+      "type": "reference",
+      "title": "Fibonacci and Phi Formulae",
+      "url": "https://geometor.github.io/knott/bibliography/knottformulae.html",
+      "kicker": "GEOMETOR • knott",
+      "description": "Dr. Ron Knott, Fibonacci and Phi Formulae (University of Surrey, 1996–2025 (fibFormulae.html)) — https://r-knott.surrey.ac.uk/Fibonacci/fibFormulae.html.",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/knott/_static/medallion.svg",
+      "image_alt": "Fibonacci and Phi Formulae",
+      "facets": {
+        "author": "Dr. Ron Knott",
+        "year": "1220",
+        "year_sort": 1220,
+        "year_display": "1220",
+        "edition_year": "2025"
+      },
+      "bib": {
+        "citation_key": "knottformulae"
+      },
+      "labels": [
+        "cite-knottformulae"
+      ]
+    },
+    "bibliography/knottgoldenstring": {
+      "id": "bibliography/knottgoldenstring",
+      "docname": "bibliography/knottgoldenstring",
+      "type": "reference",
+      "title": "The Fibonacci Rabbit Sequence (The Golden String)",
+      "url": "https://geometor.github.io/knott/bibliography/knottgoldenstring.html",
+      "kicker": "GEOMETOR • knott",
+      "description": "Dr. Ron Knott, The Fibonacci Rabbit Sequence (The Golden String) (University of Surrey, 1996–2025 (fibrab.html)) — https://r-knott.surrey.ac.uk/Fibonacci/fibrab.html.",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/knott/_static/medallion.svg",
+      "image_alt": "The Fibonacci Rabbit Sequence (The Golden String)",
+      "facets": {
+        "author": "Dr. Ron Knott",
+        "year": "1220",
+        "year_sort": 1220,
+        "year_display": "1220",
+        "edition_year": "2025"
+      },
+      "bib": {
+        "citation_key": "knottgoldenstring"
+      },
+      "labels": [
+        "cite-knottgoldenstring"
+      ]
+    },
+    "bibliography/knottnature": {
+      "id": "bibliography/knottnature",
+      "docname": "bibliography/knottnature",
+      "type": "reference",
+      "title": "Fibonacci Numbers and Nature",
+      "url": "https://geometor.github.io/knott/bibliography/knottnature.html",
+      "kicker": "GEOMETOR • knott",
+      "description": "Dr. Ron Knott, Fibonacci Numbers and Nature (University of Surrey, 1996–2025 (fibnat.html)) — https://r-knott.surrey.ac.uk/Fibonacci/fibnat.html.",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/knott/_static/medallion.svg",
+      "image_alt": "Fibonacci Numbers and Nature",
+      "facets": {
+        "author": "Dr. Ron Knott",
+        "year": "1220",
+        "year_sort": 1220,
+        "year_display": "1220",
+        "edition_year": "2025"
+      },
+      "bib": {
+        "citation_key": "knottnature"
+      },
+      "labels": [
+        "cite-knottnature"
+      ]
+    },
+    "bibliography/knottphi2d": {
+      "id": "bibliography/knottphi2d",
+      "docname": "bibliography/knottphi2d",
+      "type": "reference",
+      "title": "Phi in 2D Geometry and Trigonometry",
+      "url": "https://geometor.github.io/knott/bibliography/knottphi2d.html",
+      "kicker": "GEOMETOR • knott",
+      "description": "Dr. Ron Knott, Phi in 2D Geometry and Trigonometry (University of Surrey, 1996–2025 (phi2DGeomTrig.html)) — https://r-knott.surrey.ac.uk/Fibonacci/phi2DGeomTrig.html.",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/knott/_static/medallion.svg",
+      "image_alt": "Phi in 2D Geometry and Trigonometry",
+      "facets": {
+        "author": "Dr. Ron Knott",
+        "year": "1996",
+        "year_sort": 1996,
+        "year_display": "1996",
+        "edition_year": "2025"
+      },
+      "bib": {
+        "citation_key": "knottphi2d"
+      },
+      "labels": [
+        "cite-knottphi2d"
+      ]
+    },
+    "bibliography/knottphi3d": {
+      "id": "bibliography/knottphi3d",
+      "docname": "bibliography/knottphi3d",
+      "type": "reference",
+      "title": "The Golden Geometry of Solids or Phi in 3 Dimensions",
+      "url": "https://geometor.github.io/knott/bibliography/knottphi3d.html",
+      "kicker": "GEOMETOR • knott",
+      "description": "Dr. Ron Knott, The Golden Geometry of Solids or Phi in 3 Dimensions (University of Surrey, 1996–2025 (phi3DGeom.html)) — https://r-knott.surrey.ac.uk/Fibonacci/phi3DGeom.html.",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/knott/_static/medallion.svg",
+      "image_alt": "The Golden Geometry of Solids or Phi in 3 Dimensions",
+      "facets": {
+        "author": "Dr. Ron Knott",
+        "year": "1996",
+        "year_sort": 1996,
+        "year_display": "1996",
+        "edition_year": "2025"
+      },
+      "bib": {
+        "citation_key": "knottphi3d"
+      },
+      "labels": [
+        "cite-knottphi3d"
+      ]
+    },
+    "bibliography/knottphigits": {
+      "id": "bibliography/knottphigits",
+      "docname": "bibliography/knottphigits",
+      "type": "reference",
+      "title": "Phigits and the Base Phi System",
+      "url": "https://geometor.github.io/knott/bibliography/knottphigits.html",
+      "kicker": "GEOMETOR • knott",
+      "description": "Dr. Ron Knott, Phigits and the Base Phi System (University of Surrey, 1996–2025 (phigits.html)) — https://r-knott.surrey.ac.uk/Fibonacci/phigits.html.",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/knott/_static/medallion.svg",
+      "image_alt": "Phigits and the Base Phi System",
+      "facets": {
+        "author": "Dr. Ron Knott",
+        "year": "1996",
+        "year_sort": 1996,
+        "year_display": "1996",
+        "edition_year": "2025"
+      },
+      "bib": {
+        "citation_key": "knottphigits"
+      },
+      "labels": [
+        "cite-knottphigits"
+      ]
+    },
+    "bibliography/knottpropsphi": {
+      "id": "bibliography/knottpropsphi",
+      "docname": "bibliography/knottpropsphi",
+      "type": "reference",
+      "title": "Phi’s Fascinating Figures",
+      "url": "https://geometor.github.io/knott/bibliography/knottpropsphi.html",
+      "kicker": "GEOMETOR • knott",
+      "description": "Dr. Ron Knott, Phi’s Fascinating Figures (University of Surrey, 1996–2025 (propsOfPhi.html)) — https://r-knott.surrey.ac.uk/Fibonacci/propsOfPhi.html.",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/knott/_static/medallion.svg",
+      "image_alt": "Phi’s Fascinating Figures",
+      "facets": {
+        "author": "Dr. Ron Knott",
+        "year": "1996",
+        "year_sort": 1996,
+        "year_display": "1996",
+        "edition_year": "2025"
+      },
+      "bib": {
+        "citation_key": "knottpropsphi"
+      },
+      "labels": [
+        "cite-knottpropsphi"
+      ]
+    },
+    "bibliography/knottpuzzles2": {
+      "id": "bibliography/knottpuzzles2",
+      "docname": "bibliography/knottpuzzles2",
+      "type": "reference",
+      "title": "Harder Fibonacci Puzzles",
+      "url": "https://geometor.github.io/knott/bibliography/knottpuzzles2.html",
+      "kicker": "GEOMETOR • knott",
+      "description": "Dr. Ron Knott, Harder Fibonacci Puzzles (University of Surrey, 1996–2025 (fibpuzzles2.html)) — https://r-knott.surrey.ac.uk/Fibonacci/fibpuzzles2.html.",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/knott/_static/medallion.svg",
+      "image_alt": "Harder Fibonacci Puzzles",
+      "facets": {
+        "author": "Dr. Ron Knott",
+        "year": "1220",
+        "year_sort": 1220,
+        "year_display": "1220",
+        "edition_year": "2025"
+      },
+      "bib": {
+        "citation_key": "knottpuzzles2"
+      },
+      "labels": [
+        "cite-knottpuzzles2"
+      ]
+    },
+    "bibliography/knottpythag": {
+      "id": "bibliography/knottpythag",
+      "docname": "bibliography/knottpythag",
+      "type": "reference",
+      "title": "Pythagorean Triangles and Triples",
+      "url": "https://geometor.github.io/knott/bibliography/knottpythag.html",
+      "kicker": "GEOMETOR • knott",
+      "description": "Dr. Ron Knott, Pythagorean Triangles and Triples (University of Surrey, 1996–2025 (Pythag/pythag.html)) — https://r-knott.surrey.ac.uk/Pythag/pythag.html.",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/knott/_static/medallion.svg",
+      "image_alt": "Pythagorean Triangles and Triples",
+      "facets": {
+        "author": "Dr. Ron Knott",
+        "year": "1996",
+        "year_sort": 1996,
+        "year_display": "1996",
+        "edition_year": "2025"
+      },
+      "bib": {
+        "citation_key": "knottpythag"
+      },
+      "labels": [
+        "cite-knottpythag"
+      ]
+    },
+    "bibliography/knottsimpletrig": {
+      "id": "bibliography/knottsimpletrig",
+      "docname": "bibliography/knottsimpletrig",
+      "type": "reference",
+      "title": "Exact Trig Values for Simple Angles",
+      "url": "https://geometor.github.io/knott/bibliography/knottsimpletrig.html",
+      "kicker": "GEOMETOR • knott",
+      "description": "Dr. Ron Knott, Exact Trig Values for Simple Angles (University of Surrey, 1996–2025 (simpleTrig.html)) — https://r-knott.surrey.ac.uk/Fibonacci/simpleTrig.html.",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/knott/_static/medallion.svg",
+      "image_alt": "Exact Trig Values for Simple Angles",
+      "facets": {
+        "author": "Dr. Ron Knott",
+        "year": "1996",
+        "year_sort": 1996,
+        "year_display": "1996",
+        "edition_year": "2025"
+      },
+      "bib": {
+        "citation_key": "knottsimpletrig"
+      },
+      "labels": [
+        "cite-knottsimpletrig"
+      ]
+    },
+    "bibliography/lehmer1936": {
+      "id": "bibliography/lehmer1936",
+      "docname": "bibliography/lehmer1936",
+      "type": "reference",
+      "title": "Problem 3801 (Reciprocal Fibonacci Arctangent Identity)",
+      "url": "https://geometor.github.io/knott/bibliography/lehmer1936.html",
+      "kicker": "GEOMETOR • knott",
+      "description": "Derrick Henry Lehmer, Problem 3801 (Reciprocal Fibonacci Arctangent Identity) (American Mathematical Monthly 43 (1936), 580; solution 45 (1938), 636–637).",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/knott/_static/medallion.svg",
+      "image_alt": "Problem 3801 (Reciprocal Fibonacci Arctangent Identity)",
+      "facets": {
+        "author": "Derrick Henry Lehmer",
+        "year": "1220",
+        "year_sort": 1220,
+        "year_display": "1220",
+        "edition_year": "1938"
+      },
+      "bib": {
+        "citation_key": "lehmer1936"
+      },
+      "labels": [
+        "cite-lehmer1936"
+      ]
+    },
+    "bibliography/morrison1980": {
+      "id": "bibliography/morrison1980",
+      "docname": "bibliography/morrison1980",
+      "type": "reference",
+      "title": "A Stolarsky Array of Wythoff Pairs",
+      "url": "https://geometor.github.io/knott/bibliography/morrison1980.html",
+      "kicker": "GEOMETOR • knott",
+      "description": "David R. Morrison, A Stolarsky Array of Wythoff Pairs (A Collection of Manuscripts Related to the Fibonacci Sequence, Fibonacci Assoc., 1980, 134–136).",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/knott/_static/medallion.svg",
+      "image_alt": "A Stolarsky Array of Wythoff Pairs",
+      "facets": {
+        "author": "David R. Morrison",
+        "year": "1980",
+        "year_sort": 1980,
+        "year_display": "1980"
+      },
+      "bib": {
+        "citation_key": "morrison1980"
+      },
+      "labels": [
+        "cite-morrison1980"
+      ]
+    },
+    "bibliography/pacioli1509": {
+      "id": "bibliography/pacioli1509",
+      "docname": "bibliography/pacioli1509",
+      "type": "reference",
+      "title": "De Divina Proportione",
+      "url": "https://geometor.github.io/knott/bibliography/pacioli1509.html",
+      "kicker": "GEOMETOR • knott",
+      "description": "Luca Pacioli (illus. Leonardo da Vinci), De Divina Proportione (Venice: Paganino Paganini, 1509).",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/knott/_static/medallion.svg",
+      "image_alt": "De Divina Proportione",
+      "facets": {
+        "author": "Luca Pacioli (illus. Leonardo da Vinci)",
+        "year": "1509",
+        "year_sort": 1509,
+        "year_display": "1509"
+      },
+      "bib": {
+        "citation_key": "pacioli1509"
+      },
+      "labels": [
+        "cite-pacioli1509"
+      ]
+    },
+    "bibliography/penrose1974": {
+      "id": "bibliography/penrose1974",
+      "docname": "bibliography/penrose1974",
+      "type": "reference",
+      "title": "The Role of Aesthetics in Pure and Applied Mathematical Research",
+      "url": "https://geometor.github.io/knott/bibliography/penrose1974.html",
+      "kicker": "GEOMETOR • knott",
+      "description": "Roger Penrose, The Role of Aesthetics in Pure and Applied Mathematical Research (Bulletin of the Institute of Mathematics and Its Applications 10 (1974), 266–271).",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/knott/_static/medallion.svg",
+      "image_alt": "The Role of Aesthetics in Pure and Applied Mathematical Research",
+      "facets": {
+        "author": "Roger Penrose",
+        "year": "1974",
+        "year_sort": 1974,
+        "year_display": "1974"
+      },
+      "bib": {
+        "citation_key": "penrose1974"
+      },
+      "labels": [
+        "cite-penrose1974"
+      ]
+    },
+    "bibliography/stolarsky1977": {
+      "id": "bibliography/stolarsky1977",
+      "docname": "bibliography/stolarsky1977",
+      "type": "reference",
+      "title": "A Set of Generalized Fibonacci Sequences Such That Each Natural Number Belongs to Exactly One",
+      "url": "https://geometor.github.io/knott/bibliography/stolarsky1977.html",
+      "kicker": "GEOMETOR • knott",
+      "description": "Kenneth B. Stolarsky, A Set of Generalized Fibonacci Sequences Such That Each Natural Number Belongs to Exactly One (Fibonacci Quarterly 15(3), 1977, 224).",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/knott/_static/medallion.svg",
+      "image_alt": "A Set of Generalized Fibonacci Sequences Such That Each Natural Number Belongs to Exactly One",
+      "facets": {
+        "author": "Kenneth B. Stolarsky",
+        "year": "1220",
+        "year_sort": 1220,
+        "year_display": "1220",
+        "edition_year": "1977"
+      },
+      "bib": {
+        "citation_key": "stolarsky1977"
+      },
+      "labels": [
+        "cite-stolarsky1977"
+      ]
+    },
+    "bibliography/thompson1917": {
+      "id": "bibliography/thompson1917",
+      "docname": "bibliography/thompson1917",
+      "type": "reference",
+      "title": "On Growth and Form",
+      "url": "https://geometor.github.io/knott/bibliography/thompson1917.html",
+      "kicker": "GEOMETOR • knott",
+      "description": "D’Arcy Wentworth Thompson, On Growth and Form (Cambridge University Press, 1917 (Ch. XIV: On Leaf-Arrangement, or Phyllotaxis)).",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/knott/_static/medallion.svg",
+      "image_alt": "On Growth and Form",
+      "facets": {
+        "author": "D’Arcy Wentworth Thompson",
+        "year": "1917",
+        "year_sort": 1917,
+        "year_display": "1917"
+      },
+      "bib": {
+        "citation_key": "thompson1917"
+      },
+      "labels": [
         "cite-thompson1917"
+      ]
+    },
+    "bibliography/vajda1989": {
+      "id": "bibliography/vajda1989",
+      "docname": "bibliography/vajda1989",
+      "type": "reference",
+      "title": "Fibonacci and Lucas Numbers, and the Golden Section: Theory and Applications",
+      "url": "https://geometor.github.io/knott/bibliography/vajda1989.html",
+      "kicker": "GEOMETOR • knott",
+      "description": "Steven Vajda, Fibonacci and Lucas Numbers, and the Golden Section: Theory and Applications (Ellis Horwood, Chichester, 1989).",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/knott/_static/medallion.svg",
+      "image_alt": "Fibonacci and Lucas Numbers, and the Golden Section: Theory and Applications",
+      "facets": {
+        "author": "Steven Vajda",
+        "year": "1220",
+        "year_sort": 1220,
+        "year_display": "1220",
+        "edition_year": "1989"
+      },
+      "bib": {
+        "citation_key": "vajda1989"
+      },
+      "labels": [
+        "cite-vajda1989"
+      ]
+    },
+    "bibliography/wildberger2005": {
+      "id": "bibliography/wildberger2005",
+      "docname": "bibliography/wildberger2005",
+      "type": "reference",
+      "title": "Divine Proportions: Rational Trigonometry to Universal Geometry",
+      "url": "https://geometor.github.io/knott/bibliography/wildberger2005.html",
+      "kicker": "GEOMETOR • knott",
+      "description": "Norman J. Wildberger, Divine Proportions: Rational Trigonometry to Universal Geometry (Wild Egg Books, Sydney, 2005).",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/knott/_static/medallion.svg",
+      "image_alt": "Divine Proportions: Rational Trigonometry to Universal Geometry",
+      "facets": {
+        "author": "Norman J. Wildberger",
+        "year": "2005",
+        "year_sort": 2005,
+        "year_display": "2005"
+      },
+      "bib": {
+        "citation_key": "wildberger2005"
+      },
+      "labels": [
+        "cite-wildberger2005"
+      ]
+    },
+    "bibliography/wythoff1907": {
+      "id": "bibliography/wythoff1907",
+      "docname": "bibliography/wythoff1907",
+      "type": "reference",
+      "title": "A Modification of the Game of Nim",
+      "url": "https://geometor.github.io/knott/bibliography/wythoff1907.html",
+      "kicker": "GEOMETOR • knott",
+      "description": "Willem Abraham Wythoff, A Modification of the Game of Nim (Nieuw Archief voor Wiskunde (2) 7 (1907), 199–202).",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/knott/_static/medallion.svg",
+      "image_alt": "A Modification of the Game of Nim",
+      "facets": {
+        "author": "Willem Abraham Wythoff",
+        "year": "1907",
+        "year_sort": 1907,
+        "year_display": "1907"
+      },
+      "bib": {
+        "citation_key": "wythoff1907"
+      },
+      "labels": [
+        "cite-wythoff1907"
+      ]
+    },
+    "bibliography/zeckendorf1972": {
+      "id": "bibliography/zeckendorf1972",
+      "docname": "bibliography/zeckendorf1972",
+      "type": "reference",
+      "title": "Représentation des nombres naturels par une somme de nombres de Fibonacci ou de nombres de Lucas",
+      "url": "https://geometor.github.io/knott/bibliography/zeckendorf1972.html",
+      "kicker": "GEOMETOR • knott",
+      "description": "Édouard Zeckendorf, Représentation des nombres naturels par une somme de nombres de Fibonacci ou de nombres de Lucas (Bull. Soc. Roy. Sci. Liège 41 (1972), 179–182).",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/knott/_static/medallion.svg",
+      "image_alt": "Représentation des nombres naturels par une somme de nombres de Fibonacci ou de nombres de Lucas",
+      "facets": {
+        "author": "Édouard Zeckendorf",
+        "year": "1220",
+        "year_sort": 1220,
+        "year_display": "1220",
+        "edition_year": "1972"
+      },
+      "bib": {
+        "citation_key": "zeckendorf1972"
+      },
+      "labels": [
+        "cite-zeckendorf1972"
       ]
     },
     "catalog/01-flat-geometry/01-golden-section-segment/index": {
@@ -1453,42 +2281,42 @@
   "labels": {
     "about": "about/index",
     "about-index": "about/index",
-    "bibliography": "bibliography",
-    "cite-knottfibhub": "bibliography",
-    "cite-knottphi2d": "bibliography",
-    "cite-knottsimpletrig": "bibliography",
-    "cite-knottphi3d": "bibliography",
-    "cite-knottpropsphi": "bibliography",
-    "cite-knottphigits": "bibliography",
-    "cite-knottgoldenstring": "bibliography",
-    "cite-knottfibrep": "bibliography",
-    "cite-knottfibgen": "bibliography",
-    "cite-knottpythag": "bibliography",
-    "cite-knottpuzzles2": "bibliography",
-    "cite-knottformulae": "bibliography",
-    "cite-knottfibpi": "bibliography",
-    "cite-knottnature": "bibliography",
-    "cite-euclidelements": "bibliography",
-    "cite-pacioli1509": "bibliography",
-    "cite-hambidge1920": "bibliography",
-    "cite-wildberger2005": "bibliography",
-    "cite-penrose1974": "bibliography",
-    "cite-gardner1977": "bibliography",
-    "cite-gauss1801": "bibliography",
-    "cite-coxeter1973": "bibliography",
-    "cite-vajda1989": "bibliography",
-    "cite-hurwitz1891": "bibliography",
-    "cite-bergman1957": "bibliography",
-    "cite-zeckendorf1972": "bibliography",
-    "cite-wythoff1907": "bibliography",
-    "cite-stolarsky1977": "bibliography",
-    "cite-morrison1980": "bibliography",
-    "cite-horadam1961": "bibliography",
-    "cite-gardner1956": "bibliography",
-    "cite-horadam1962": "bibliography",
-    "cite-honsberger1985": "bibliography",
-    "cite-lehmer1936": "bibliography",
-    "cite-thompson1917": "bibliography",
+    "cite-bergman1957": "bibliography/bergman1957",
+    "cite-coxeter1973": "bibliography/coxeter1973",
+    "cite-euclidelements": "bibliography/euclidelements",
+    "cite-gardner1956": "bibliography/gardner1956",
+    "cite-gardner1977": "bibliography/gardner1977",
+    "cite-gauss1801": "bibliography/gauss1801",
+    "cite-hambidge1920": "bibliography/hambidge1920",
+    "cite-honsberger1985": "bibliography/honsberger1985",
+    "cite-horadam1961": "bibliography/horadam1961",
+    "cite-horadam1962": "bibliography/horadam1962",
+    "cite-hurwitz1891": "bibliography/hurwitz1891",
+    "bibliography": "bibliography/index",
+    "cite-knottfibgen": "bibliography/knottfibgen",
+    "cite-knottfibhub": "bibliography/knottfibhub",
+    "cite-knottfibpi": "bibliography/knottfibpi",
+    "cite-knottfibrep": "bibliography/knottfibrep",
+    "cite-knottformulae": "bibliography/knottformulae",
+    "cite-knottgoldenstring": "bibliography/knottgoldenstring",
+    "cite-knottnature": "bibliography/knottnature",
+    "cite-knottphi2d": "bibliography/knottphi2d",
+    "cite-knottphi3d": "bibliography/knottphi3d",
+    "cite-knottphigits": "bibliography/knottphigits",
+    "cite-knottpropsphi": "bibliography/knottpropsphi",
+    "cite-knottpuzzles2": "bibliography/knottpuzzles2",
+    "cite-knottpythag": "bibliography/knottpythag",
+    "cite-knottsimpletrig": "bibliography/knottsimpletrig",
+    "cite-lehmer1936": "bibliography/lehmer1936",
+    "cite-morrison1980": "bibliography/morrison1980",
+    "cite-pacioli1509": "bibliography/pacioli1509",
+    "cite-penrose1974": "bibliography/penrose1974",
+    "cite-stolarsky1977": "bibliography/stolarsky1977",
+    "cite-thompson1917": "bibliography/thompson1917",
+    "cite-vajda1989": "bibliography/vajda1989",
+    "cite-wildberger2005": "bibliography/wildberger2005",
+    "cite-wythoff1907": "bibliography/wythoff1907",
+    "cite-zeckendorf1972": "bibliography/zeckendorf1972",
     "knott-1-1": "catalog/01-flat-geometry/01-golden-section-segment/index",
     "knott-1-2": "catalog/01-flat-geometry/02-golden-rectangles-and-spiral/index",
     "knott-1-3": "catalog/01-flat-geometry/03-golden-triangles-and-gnomons/index",
