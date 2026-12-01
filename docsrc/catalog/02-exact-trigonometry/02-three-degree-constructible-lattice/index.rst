@@ -39,7 +39,7 @@ with the equilateral and half-right subfield :math:`\mathbb{Q}(\sqrt{2}, \sqrt{3
 generates closed-form square-root radicals for **all 29 acute multiples of** :math:`3^\circ`
 (:cite:`KnottSimpleTrig`).
 
-* **Euclid IV.16 Regular 15-Gon & 3° Generator**: On unit circle :g:`(O, U) <knott-2-2.g1:( O U )>`,
+* :ref:`Euclid IV.16 <euclid:iv.16>` **Regular 15-Gon & 3° Generator**: On unit circle :g:`(O, U) <knott-2-2.g1:( O U )>`,
   superimposing equilateral ray :g:`OP60 <knott-2-2.g1:/ O P60 />` (:math:`60^\circ`) and
   pentagonal ray :g:`OP72 <knott-2-2.g1:/ O P72 />` (:math:`72^\circ`) isolates the
   :math:`12^\circ` regular pentadecagon arc, making chord :g:`P60P72 <knott-2-2.g1:/ P60 P72 />`

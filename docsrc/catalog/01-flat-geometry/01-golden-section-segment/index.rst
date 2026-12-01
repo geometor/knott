@@ -36,7 +36,7 @@ Constructive Synthesis & Exact Proof
 
 :person:`Dr. Ron Knott <knott>` opens his 2D Golden Geometry survey (:cite:`KnottPhi2D`)
 by pairing the two complementary compass-and-straightedge problems of :person:`Euclid <euclid>`
-(:cite:`EuclidElements`, Books II.11 and VI.30): extending a given straight segment
+(:cite:`EuclidElements`, :ref:`II.11 <euclid:ii.11>` and :ref:`VI.30 <euclid:vi.30>`): extending a given straight segment
 externally in :term:`extreme and mean ratio <extreme-and-mean-ratio>`, and dividing
 the same segment internally.
 
