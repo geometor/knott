@@ -41,8 +41,7 @@ sides form a geometric progression (:cite:`KnottPhi2D`).
 * **Euclidean Geometric-Mean Construction**: Along diameter segment from
   :g:`D <knott-1-5.g1:D>` :math:`(-1, 0)` through :g:`B <knott-1-5.g1:B>` :math:`(0, 0)` to
   :g:`E <knott-1-5.g1:E>` :math:`(\Phi, 0)`, Thales semicircle :g:`(O, E) <knott-1-5.g1:( O E )>`
-  cuts the vertical axis at :g:`C <knott-1-5.g1:C>` :math:`(0, \sqrt{\Phi})` (*Elements*
-  VI.13). In :term:`Kepler triangle <kepler-triangle>` :g:`DBC <knott-1-5.g1:< D B C >>`,
+  cuts the vertical axis at :g:`C <knott-1-5.g1:C>` :math:`(0, \sqrt{\Phi})` (:ref:`Elements VI.13 <euclid:vi.13>`). In :term:`Kepler triangle <kepler-triangle>` :g:`DBC <knott-1-5.g1:< D B C >>`,
   short leg :g:`BD <knott-1-5.g1:/ B D />`, long leg :g:`BC <knott-1-5.g1:/ B C />`, and
   hypotenuse :g:`DC <knott-1-5.g1:/ D C />` (which is :eq:`equal <knott-1-5.g1:/ D C / = knott-1-5.g1:/ B E />`
   to golden segment :g:`BE <knott-1-5.g1:/ B E />`, joined by chord :g:`CE <knott-1-5.g1:/ C E />`)

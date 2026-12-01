@@ -34,7 +34,7 @@ Curated Source & Catalog Provenance
 Constructive Synthesis & Exact Proof
 ------------------------------------
 
-In *Elements* XIII.17 (:cite:`EuclidElements`), :person:`Euclid <euclid>` constructs the
+In :ref:`Elements XIII.17 <euclid:xiii.17>` (:cite:`EuclidElements`), :person:`Euclid <euclid>` constructs the
 regular dodecahedron by erecting roof-like pentagonal *hipped* wedges onto the six faces of
 a cube; :person:`Dr. Ron Knott <knott>` (:cite:`KnottPhi3D`) highlights the resulting
 symmetric compound of five cubes inscribed inside a single dodecahedron.

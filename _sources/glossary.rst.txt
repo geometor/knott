@@ -24,7 +24,7 @@ Positive root Φ = (1+√5)/2 ≈ 1.6180339887 of x^2 − x − 1 = 0, paired in
 Extreme and Mean Ratio
 ----------------------
 
-*ἄκρος καὶ μέσος λόγος (Euclid VI.def.3)*
+*ἄκρος καὶ μέσος λόγος* (:ref:`Euclid VI.def.3 <euclid:vi.def.3>`)
 
 Division of a straight segment AB at G such that the whole AB is to the greater part AG as AG is to the lesser part GB (AB : AG = AG : GB = Φ).
 
@@ -80,7 +80,7 @@ Golden Triangle (Acute)
 
 *72°–72°–36° isosceles triangle*
 
-Euclid IV.10 isosceles triangle with leg-to-base ratio Φ : 1 and exact spreads s(72°) = (5+√5)/8 and s(36°) = (5−√5)/8.
+:ref:`Euclid IV.10 <euclid:iv.10>` isosceles triangle with leg-to-base ratio Φ : 1 and exact spreads s(72°) = (5+√5)/8 and s(36°) = (5−√5)/8.
 
 .. _term-golden-gnomon:
 

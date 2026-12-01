@@ -34,7 +34,7 @@ Curated Source & Catalog Provenance
 Constructive Synthesis & Exact Proof
 ------------------------------------
 
-In *Elements* IV.10 (:cite:`EuclidElements`), :person:`Euclid <euclid>` constructs
+In :ref:`Elements IV.10 <euclid:iv.10>` (:cite:`EuclidElements`), :person:`Euclid <euclid>` constructs
 an isosceles triangle having each base angle double the apex angle; :person:`Dr. Ron Knott <knott>`
 (:cite:`KnottPhi2D`) develops its paired acute/obtuse :term:`gnomon` recursion as the
 backbone of pentagonal geometry.
