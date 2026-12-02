@@ -2229,7 +2229,8 @@
       "title": "Sources",
       "url": "https://geometor.github.io/knott/sources/",
       "kicker": "GEOMETOR • knott",
-      "description_source": "empty",
+      "description": "This codex organizes Mathematical Catalog of Fibonacci Numbers and the Golden Section into exact, verifiable geometric constructions and structured scholarly entries.",
+      "description_source": "fallback",
       "emblem": "https://geometor.github.io/knott/_static/medallion.svg",
       "image_alt": "Sources",
       "labels": [
