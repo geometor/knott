@@ -13,6 +13,7 @@
 :kicker: University of Surrey Archive · 6 Collections · 22 Certified Models
 :description: Six thematic collections spanning planar golden constructions, exact pentagonal and 3° trigonometry, orthogonal polyhedra, Bergman base-Φ phigits, Wythoff/Stolarsky arrays, and Fibonacci–Lucas identities.
 :card_image: catalog/01-flat-geometry/02-golden-rectangles-and-spiral/knott-1-2.g1.svg
+:media_style: vector
 
 .. _knott-catalog:
 
