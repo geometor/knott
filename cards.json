@@ -1367,6 +1367,7 @@
       "emblem": "https://geometor.github.io/knott/_static/medallion.svg",
       "image": "https://geometor.github.io/knott/catalog/01-flat-geometry/02-golden-rectangles-and-spiral/knott-1-2.g1.svg",
       "image_alt": "Mathematical Catalog",
+      "media_style": "vector",
       "facets": {
         "author": "Dr. Ron Knott & phi ARCHITECT",
         "year": "1996",
